@@ -1,0 +1,14 @@
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\bin\Debug\net9.0\TreinoNU.exe
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\bin\Debug\net9.0\TreinoNU.deps.json
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\bin\Debug\net9.0\TreinoNU.runtimeconfig.json
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\bin\Debug\net9.0\TreinoNU.dll
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\bin\Debug\net9.0\TreinoNU.pdb
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\TreinoNU.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\TreinoNU.AssemblyInfoInputs.cache
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\TreinoNU.AssemblyInfo.cs
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\TreinoNU.csproj.CoreCompileInputs.cache
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\TreinoNU.dll
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\refint\TreinoNU.dll
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\TreinoNU.pdb
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\TreinoNU.genruntimeconfig.cache
+C:\Users\Usuário\Desktop\treino_NU\TreinoNU\obj\Debug\net9.0\ref\TreinoNU.dll
