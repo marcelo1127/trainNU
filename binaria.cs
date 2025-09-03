@@ -3,7 +3,7 @@ class Bi
 {
     public static void Binaria()
     {
-        int[] Num = { 10, 20, 30, 40, 50, 60, 70, 80, 90, 100 };
+        int[] Num = { 1,10, 20, 30, 40, 50, 60, 70, 80, 90, 100 };
         int procurar = 70;
         int inicio = 0;
         int Fim = Num.Length - 1;

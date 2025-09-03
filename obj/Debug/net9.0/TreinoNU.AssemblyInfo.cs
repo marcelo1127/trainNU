@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TreinoNU")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+dd6f2db6ec2d83664e0c48bbb920d62e35c9a877")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0ba0853d4d96d687ed6d7be6eaa3b0f22de46bcd")]
 [assembly: System.Reflection.AssemblyProductAttribute("TreinoNU")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TreinoNU")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
